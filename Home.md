@@ -34,7 +34,7 @@ with a push message at you phone. (The mail stuff is still work in progress).
 
 8. Now you will run `Server.py` script. This will create a folder at your Desktop called `Pi_Secure` after that minimize the window and run `setup.py` and follow the instruction of the script (there is only one ^^). After that you can delete the `Pi_Secure-master` folder, but make sure you don`t miss something.
 
-9. Let`s move back to our computer, and open up `ui.py` and search for the `host` variable again and paste the Ip between the two `" "`. (Currently there is a Ip inside just remove it.) and then you have to look for the `cascade_path` variable and paste the path to the cascade. (For that change the `D:\DOWNLOADS` to the folder were you saved the directory.
+9. Lets move back to our computer, and open up `ui.py` and search for the `host` variable again and paste the Ip between the two `" "`. (Currently there is a Ip inside just remove it.) and then you have to look for the `cascade_path` variable and paste the path to the cascade. (For that change the `D:\DOWNLOADS` to the folder were you saved the directory.
 
 10. If you want to start a script on Windows open a command prompt an type `python ui.py` and now you can run the script if you add anaconda to you system variables.
 
