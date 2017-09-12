@@ -7,7 +7,7 @@ you know that? Or you are scared that somebody brake in you house?
 ## You can be helped out!
 With this software you can easy setup a camera and connect it with a Raspberry Pi.
 You add faces in the databank and if somebody that is not listed in the databank you will be notified per mail and
-with a push message at you phone. (The mail stuff is still work in progress).
+with a push message at you phone. (The mail stuff is working, since 12.09.2017).
 
 ### What you will need:
 1. A computer
@@ -34,7 +34,7 @@ with a push message at you phone. (The mail stuff is still work in progress).
 
 8. Now you will run `Server.py` script. This will create a folder at your Desktop called `Pi_Secure` after that minimize the window and run `setup.py` and follow the instruction of the script (there is only one ^^). After that you can delete the `Pi_Secure-master` folder, but make sure you don`t miss something.
 
-9. Lets move back to our computer, and open up `ui.py` and search for the `host` variable again and paste the Ip between the two `" "`. (Currently there is a Ip inside just remove it.) and then you have to look for the `cascade_path` variable and paste the path to the cascade. (For that change the `D:\DOWNLOADS` to the folder were you saved the directory.
+9. Lets move back to our computer, and open up `ui.py` and search for the `host` variable again and paste the Ip between the two `" "`. (Currently there is a Ip inside just remove it.) and then you have to look for the `cascade_path` variable and paste the path to the cascade. (For that change the `D:\DOWNLOADS` to the folder were you saved the directory).
 
 10. If you want to start a script on Windows open a command prompt an type `python ui.py` and now you can run the script if you add anaconda to you system variables.
 
@@ -50,4 +50,11 @@ b2a4753b01df8d62c6b0fe2bxxxxxxxx`. Write them ****manualy**** in in the Boxes fi
 15. And now finalllllyyyy we are running the `handler.py` script and the handler starts running with the webcam that is connected to the Rasperry. Test it by hold your face at the camera and look for the name the system is out printing.
 
 16. Now you can explore the UI or whatever, if you got problems, questions or feedback mail me or/and open an issue.
-If you read it at the 11.09.2017 be sure the code will be updatet this week. And if you want more stay ready for the payed Version (if you are interested in this mail me aswell ;) )
+If you read it at the 11.09.2017 be sure the code will be updatet this week. And if you want more, stay ready for the payed Version (if you are interested in this mail me aswell ;) )
+***
+
+***
+
+***
+
+***
